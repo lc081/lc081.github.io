@@ -1,6 +1,5 @@
 body {
     margin: 0;
-    border: 5px solid #FFEBD5;
  font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: 500;
@@ -53,7 +52,7 @@ body a:hover {
 
 body a:active {
     color: rgb(9, 7, 7);
-    background-color: #ff003d;
+    background-color: #ff003c00;
 }
 header {
     height:55px;
@@ -69,19 +68,22 @@ header {
     );
 }
 header .logo {
-    font-size: 15px;
-    line-height: 14px;
-    font-weight: 600;
+    font-size: 13px;
+    line-height: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000000;
 }
 header nav {
  display: flex;
  flex-direction: row;
  align-items: center;
- gap:  30px;
+ gap:  38px;
 }
 header nav a {
        color: #000000;
-    font-size: 13px;
+    font-size: 11px;
+    font-weight: 600;
     text-decoration: none;
 }
 .headlines{
@@ -105,18 +107,18 @@ border-radius: 8px;
     padding: 0 15px;
     width: fit-content;
     background: #FFEBD5;
-    font-size: 19px;
-    font-weight: 500;
+    font-size: 14px;
+    font-weight: 900;
 }
 .headline-box p {
     margin: 0;
     font-size: 11px;
-    line-height: 1.25;
+    line-height: 1.75;
     text-align: justify;
 
 }
 .gradient-section {
-    height: 350px;
+    height: 500px;
     overflow: hidden;
     position: relative;
 

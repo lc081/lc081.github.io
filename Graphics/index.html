@@ -1,55 +1,88 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
-        <link rel="stylesheet" type="text/css" href="../style.css" />
+        <link rel="stylesheet" type="text/css" href="../graphics.html/style.css" />
         <title>
             Lilys Graphics
         </title>
     </head>
-    <body>
-        <h1><a href="/index.html">Lily Cooper</a></h1>
-        <h3><a href="/ABOUT/">About</a></h3>
-        <h3><a href="/Book Covers/">Book Covers</a></h3>
-        <h3><a href="/Graphics/">Graphics</a></h3>
-        <h3><a href="/Posters/">Posters</a></H3>
-        <h1>
-            Some of my Graphics!
-        </h1>
-        <br/>
-     <div>
-        <h3>"Farmer's Table" Emblem on menu redesign</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/graphic 1.jpg" alt="portfolio"/>
-        <h3>"The Master and his Music" Vinyl Redesign</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/graphic 2.jpg" alt="portfolio"/>
-        <h3>"Green Route" Original app design</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/graphic 3.jpg" alt="portfolio"/>
-        <br>
-        <h4>
-            Lily Cooper
-        </h1>
-        <h5><a href="/ABOUT/">About</a></h3>
-        <h5><a href="/Book Covers/">Book Covers</a></h3>
-        <h5><a href="/Graphics/">Graphics</a></h3>
-        <h5><a href="/Posters/">Posters</a></H3>
-        <h6>Copyright © 2026 Lily Cooper</h6>
+    <body class="graphics-page">
+        <header class="site-header">
+            <a href="../index.html" class="logo">
+            LILY<br>COOPER
+            </a>
 
-    </body>
-</html>
+   <nav class="site-nav">
+
+        <a href="../index.html">HOME</a>
+        <a href="/ABOUT/">ABOUT</a>
+        <a href="/Book Covers/">BOOK COVERS</a>
+        <a href="/Graphics/">GRAPHICS</a>
+        <a href="/Posters/">POSTERS</a>
+        </nav>
+    </header>
+    <main class="graphics-content">
+        <section class="project-row">
+     <div class="project-image">
+        <img src="../assets/graphic 2.jpg" 
+        alt="The Master and his Music Vinyl Redesign"/>
+        </div>
+        <div class="project-description">
+            <h2>The Master and his Music</h2>
+            <p>A project I worked on for about two months, an album re-design 
+            of one of my favorite records. Something particularly interesting 
+            about this project was that it was designed with the purpose of “moving” in augmented reality!</p>
+        </div>
+        </section>
+        <section class="project-row reverse">
+            <div class="project-image">
+                <img src="../assets/graphic 3.jpg" alt="Green Route Original app design"/>
+            </div>
+            <div class="project-description">
+                <h2>Green Route</h2>
+                <p>A group project, meant to revitalize the bug-ridden app that 
+                    is the University of Arkansas main mode of Bus organization 
+                    and transportation. It comes with a little twist; that of sustainability!</p>
+            </div>
+        </section>
+        <section class="project-row">
+            <div class="project-image">
+                <img src="../assets/graphic 1.jpg" alt="Farmer's Table Emblem on menu redesign"/>
+            </div>
+            <div class="project-description">
+                <h2>Farmer's Table</h2>
+                <p>Redesigning a menu for a local restaurant in Fayetteville, I 
+                    created and illustrated this emblem to serve as a secondary logo. 
+                    I added a texture to the type that really adds a “farmhouse” vibe to it!</p>
+            </div>
+        </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-logo">
+                LILY<br>COOPER
+            </div>
+            <nav class="footer-nav">
+                <a href="/index.html">HOME</a>
+                <a href="/ABOUT/">ABOUT</a>
+                <a href="/Book Covers/">BOOK COVERS</a>
+                <a href="/Graphics/">GRAPHICS</a>
+                <a href="/Posters/">POSTERS</a>
+            </nav>
+            <div class="socials">
+                <a href="#" aria-label="Instagram" class="instagram">
+                ◎
+            </a>
+
+            <a href="#" aria-label="LinkedIn" class="linkedin">
+                in
+            </a>
+            </div>
+            <small>Copyright © 2026 Lily Cooper</small>
+        </footer>
+        </body>
+    </html>
