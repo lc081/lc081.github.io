@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
@@ -10,22 +11,28 @@
         </title>
     </head>
     <body>
-        <header>
-            <div class="logo">
-                <a href="/index.html">LILY<br>
-                COOPER</a>
-            </div>
-    <nav>
+       <header class="site-header">
+    <div class="logo">
+        <a href="/index.html">LILY<br>COOPER</a>
+    </div>
+
+    <button class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav">
+        ☰
+    </button>
+
+    <nav class="site-nav" id="site-nav">
         <a href="/index.html">HOME</a>
         <a href="/ABOUT/">ABOUT</a>
         <a href="/Book Covers/">BOOK COVERS</a>
         <a href="/Graphics/">GRAPHICS</a>
         <a href="/Posters/">POSTERS</a>
     </nav>
- </header>
+</header>
 
  <section class="hero">
-    <section class="hero">
 
     <img
         src="./assets/gradient_portfolio.jpg"
@@ -43,8 +50,7 @@
         TAKE A LOOK</a>
 
     </div>
-    </section>
- </section>
+</section>
         
 <section class="headlines">
     <div class="headline-box">
@@ -91,12 +97,35 @@
         COOPER
     </div>
     <nav>
-        <a href="/ABOUT/">About</a>
-        <a href="/Book Covers/">Book Covers</a>
-        <a href="/Graphics/">Graphics</a>
-        <a href="/Posters/">Posters</a>
+        <a href="/index.html">HOME</a>
+        <a href="/ABOUT/">ABOUT</a>
+        <a href="/Book Covers/">BOOK COVERS</a>
+        <a href="/Graphics/">GRAPHICS</a>
+        <a href="/Posters/">POSTERS</a>
     </nav>
     <small>Copyright © 2026 Lily Cooper</small>
 </footer>
+<script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".site-nav");
+
+    menuButton.addEventListener("click", function () {
+        navigation.classList.toggle("is-open");
+
+        const isOpen = navigation.classList.contains("is-open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("is-open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+            $(".navbar").fadeOut();
+        });
+    });
+</script>
     </body>
 </html>

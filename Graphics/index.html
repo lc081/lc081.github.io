@@ -13,11 +13,18 @@
     </head>
     <body class="graphics-page">
         <header class="site-header">
-            <a href="../index.html" class="logo">
-            LILY<br>COOPER
-            </a>
+           <a href="../index.html" class="logo">
+    LILY<br>COOPER
+</a>
 
-   <nav class="site-nav">
+<button class="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="site-nav">
+    ☰
+</button>
+
+<nav class="site-nav" id="site-nav">
 
         <a href="../index.html">HOME</a>
         <a href="/ABOUT/">ABOUT</a>
@@ -84,5 +91,26 @@
             </div>
             <small>Copyright © 2026 Lily Cooper</small>
         </footer>
+        <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".site-nav");
+
+    menuButton.addEventListener("click", function () {
+        navigation.classList.toggle("is-open");
+
+        const isOpen = navigation.classList.contains("is-open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("is-open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+        });
+    });
+</script>
         </body>
     </html>

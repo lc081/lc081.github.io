@@ -1,40 +1,111 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
-        <link rel="stylesheet" type="text/css" href="../style.css" />
+        <link rel="stylesheet" type="text/css" href="../ABOUT/style.css" />
         <title>
-            ABOUT LILY COOPER
+            About
         </title>
     </head>
-    <body>
-        <h1><a href="/index.html">Lily Cooper</a></h1>
-        <h3><a href="/ABOUT/">About</a></h3>
-        <h3><a href="/Book Covers/">Book Covers</a></h3>
-        <h3><a href="/Graphics/">Graphics</a></h3>
-        <h3><a href="/Posters/">Posters</a></H3>
-        <h1>
-            Here's a little about me!
-        </h1>
-        <p>I am currently a Junior Graphic Designer 
-        at the University of Arkansas, with a higher focus on book cover design and logos.</p>
-        <br/>
-     <div>
-        <p>Come check me out on <a href="https://www.linkedin.com/in/lily-cooper-01718730a/" target="_blank" rel="noopener no referrer
-            ">LinkedIn!
-        </a></p>
-        <img src="../assets/portfolio pic.jpg" alt="portfolio"/>
-        <br>
-        <h4>
-            Lily Cooper
-        </h1>
-        <h5><a href="/ABOUT/">About</a></h3>
-        <h5><a href="/Book Covers/">Book Covers</a></h3>
-        <h5><a href="/Graphics/">Graphics</a></h3>
-        <h5><a href="/Posters/">Posters</a></H3>
-        <h6>Copyright © 2026 Lily Cooper</h6>
+    <body class="about-page">
+        <header class="site-header">
+            <a href="../index.html" class="logo">
+            LILY<br>COOPER
+            </a>
+            <button class="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="site-nav">
+    ☰
+</button>
+   <nav class="site-nav">
 
-    </body>
-</html>
+        <a href="../index.html">HOME</a>
+        <a href="/ABOUT/">ABOUT</a>
+        <a href="/Book Covers/">BOOK COVERS</a>
+        <a href="/Graphics/">GRAPHICS</a>
+        <a href="/Posters/">POSTERS</a>
+        </nav>
+    </header>
+ <main class="about-content">
+
+    <div class="about-photo">
+        <img src="../assets/cover.JPEG"
+             alt="Portrait of Lily Cooper">
+    </div>
+
+    <div class="about-description">
+        <h2>A little bit about Lily</h2>
+
+        <p>
+            I am currently on my Second year in the
+            University of Arkansas Graphic Design
+            program, and on year 3 of university
+            overall. I love gathering new experiences,
+            wether it’s trying new foods, traveling, or
+            just pushing myself past my comfort
+            zone. I have a passion for visual
+            storytelling, thoughtful design, and
+            creative problem-solving. Drawn to the
+            details just as much as the big picture, I
+            enjoy exploring the relationship
+            between concept and execution to
+            create work that is both visually
+            engaging and meaningful. From
+            branding and typography to digital
+            experiences, I'm always looking for new
+            perspectives and unexpected ways to
+            bring ideas to life.
+        </p>
+    </div>
+
+</main>
+        <footer class="site-footer">
+            <div class="footer-logo">
+                LILY<br>COOPER
+            </div>
+            <nav class="footer-nav">
+                <a href="/index.html">HOME</a>
+                <a href="/ABOUT/">ABOUT</a>
+                <a href="/Book Covers/">BOOK COVERS</a>
+                <a href="/Graphics/">GRAPHICS</a>
+                <a href="/Posters/">POSTERS</a>
+            </nav>
+            <div class="socials">
+                <a href="#" aria-label="Instagram" class="instagram">
+                ◎
+            </a>
+
+            <a href="#" aria-label="LinkedIn" class="linkedin">
+                in
+            </a>
+            </div>
+            <small>Copyright © 2026 Lily Cooper</small>
+        </footer>
+        <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".site-nav");
+
+    menuButton.addEventListener("click", function () {
+        navigation.classList.toggle("is-open");
+
+        const isOpen = navigation.classList.contains("is-open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("is-open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+        });
+    });
+</script>
+        </body>
+    </html>

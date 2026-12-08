@@ -1,55 +1,121 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
-        <link rel="stylesheet" type="text/css" href="../style.css" />
+        <link rel="stylesheet" type="text/css" href="../Book Covers/style.css" />
         <title>
-            Lilys Book Covers
+            Book Covers
         </title>
     </head>
-    <body>
-        <h1><a href="/index.html">Lily Cooper</a></h1>
-        <h3><a href="/ABOUT/">About</a></h3>
-        <h3><a href="/Book Covers/">Book Covers</a></h3>
-        <h3><a href="/Graphics/">Graphics</a></h3>
-        <h3><a href="/Posters/">Posters</a></H3>
-        <h1>
-            Some of my Book Covers!
-        </h1>
-        <br/>
-     <div>
-        <h3>"The Wolf and the Lamb" Book cover</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/book cover 3.jpg" alt="portfolio"/>
-        <h3>"This is Water" Book cover</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/book cover.jpg" alt="portfolio"/>
-        <h3>"Ode to Scissors" Book Cover</h3>
-        <br>
-        <p>lorem ipsum dolor sit amet consectetur adipiscing 
-        elit veniam molestias vel facilis quod veniam iusto 
-        deleniti mollit lorem est nulla excepteur expedita dolor 
-        excepturi dolores fuga tempor nisi at qui</p>
-        <img src="../assets/book cover2.jpg" alt="portfolio"/>
-        <br>
-        <h4>
-            Lily Cooper
-        </h1>
-        <h5><a href="/ABOUT/">About</a></h3>
-        <h5><a href="/Book Covers/">Book Covers</a></h3>
-        <h5><a href="/Graphics/">Graphics</a></h3>
-        <h5><a href="/Posters/">Posters</a></H3>
-        <h6>Copyright © 2026 Lily Cooper</h6>
+    <body class="book-covers-page">
+        <header class="site-header">
+            <a href="../index.html" class="logo">
+            LILY<br>COOPER
+            </a>
+            <button class="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="site-nav">
+    ☰
+</button>
 
-    </body>
-</html>
+   <nav class="site-nav">
+
+        <a href="../index.html">HOME</a>
+        <a href="/ABOUT/">ABOUT</a>
+        <a href="/Book Covers/">BOOK COVERS</a>
+        <a href="/Graphics/">GRAPHICS</a>
+        <a href="/Posters/">POSTERS</a>
+        </nav>
+    </header>
+    <main class="book-covers-content">
+        <section class="project-row">
+     <div class="project-image">
+        <img src="../assets/book cover 3.jpg" alt="The Wolf and the Lamb" Book cover/>
+        </div>
+        <div class="project-description">
+            <h2>"The Wolf and the Lamb" Book cover</h2>
+            <p>An Aesop’s Fable reimagined, I love to style black and white images 
+                on starkly contrasting colors. With a heavy grid presence, this 
+                project gives a clean, but in-your-face kind of vibe. </p>
+        </div>
+        </section>
+        <section class="project-row reverse">
+            <div class="project-image">
+                <img src="../assets/book cover.jpg" alt="&quot;This is Water&quot; Book cover"/>
+            </div>
+            <div class="project-description">
+                <h2>"This is Water" Book cover</h2>
+                <p>Producing this project with strict rules of 
+                    only utilizing ONe font as well as ONE color, 
+                    in different opacities was not an easy feat. However, 
+                    experimenting and pushing the limits to what I could 
+                    do with such constrictions was a fun challenge!</p>
+            </div>
+        </section>
+        <section class="project-row">
+            <div class="project-image">
+                <img src="../assets/book cover2.jpg" alt="&quot;Ode to Scissors&quot; Book cover"/>
+            </div>
+            <div class="project-description">
+                <h2>"Ode to Scissors" Book Cover
+
+                </h2>
+                <p>Highlighting one of Pablo Neruda’s poems 
+                    in Ode to Common Things, I delved deep 
+                    into his meaning and tied greek mythology 
+                    into the mix. Taking on a more brutalist 
+                    aesthetic, I challenged myself to stay away 
+                    from bright colors and oversaturation. </p>
+            </div>
+        </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-logo">
+                LILY<br>COOPER
+            </div>
+            <nav class="footer-nav">
+                <a href="/index.html">HOME</a>
+                <a href="/ABOUT/">ABOUT</a>
+                <a href="/Book Covers/">BOOK COVERS</a>
+                <a href="/Graphics/">GRAPHICS</a>
+                <a href="/Posters/">POSTERS</a>
+            </nav>
+            <div class="socials">
+                <a href="#" aria-label="Instagram" class="instagram">
+                ◎
+            </a>
+
+            <a href="#" aria-label="LinkedIn" class="linkedin">
+                in
+            </a>
+            </div>
+            <small>Copyright © 2026 Lily Cooper</small>
+        </footer>
+        <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".site-nav");
+
+    menuButton.addEventListener("click", function () {
+        navigation.classList.toggle("is-open");
+
+        const isOpen = navigation.classList.contains("is-open");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("is-open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+        });
+    });
+</script>
+        </body>
+    </html>
