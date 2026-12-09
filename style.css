@@ -35,7 +35,7 @@ font-weight: 500;
 } 
 .button {
     padding: 6px 13px;
-    background: white;
+    background: #FFEBD5;
     color: #ff3d3d;
     text-decoration: none;
     font-size: 13px;
@@ -47,7 +47,7 @@ body b{display: flex;
     gap: 8px;}
 }
 body a:hover {
-    color: #ff3d3d;
+    color: #ffffff;
 }
 
 body a:active {
@@ -200,24 +200,28 @@ footer nav a {
 
 .socials {
     display: flex;
-    gap: 30px;
-    margin-bottom: 12px;
-}
-
-.socials span {
-    width: 36px;
-    height: 36px;
-
-    display: flex;
     align-items: center;
+    gap: 18px;
+    margin-bottom: 12px;
+  }
+
+  .socials a {
+    width: 19px;
+    height: 19px;
+display: flex;
     justify-content: center;
+    align-items: center;
+    color:#FFEBD5;
+    background: #000000;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+  }
 
-    background: #000;
-    color: #fff;
-
-    border-radius: 50%;
-}
-
+  .linkedin {
+    border-radius: 5px;
+    font-size: 12px;
+    text-decoration: none;
+  }
 footer small {
     font-size: 7px;
 }
